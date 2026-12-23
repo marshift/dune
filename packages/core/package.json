@@ -40,8 +40,8 @@
 		"prepublish": "tsc"
 	},
 	"dependencies": {
-		"@bgotink/kdl": "0.4.0",
-		"jsep": "^1.4.0",
-		"sucrase": "^3.35.1"
+		"@bgotink/kdl": "0.4.x",
+		"jsep": "1.6.x",
+		"sucrase": "3.35.x"
 	}
 }

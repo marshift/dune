@@ -5,7 +5,7 @@
 
 	"workspaces": ["./packages/*"],
 	"devDependencies": {
-		"@types/node": "^25.9.1",
-		"typescript": "^6.0.3"
+		"@types/node": "26.x",
+		"typescript": "7.x"
 	}
 }

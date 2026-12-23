@@ -33,12 +33,12 @@
 	},
 	"dependencies": {
 		"@dunejs/core": "2.x",
-		"@marshift/argus": "^1.2.2",
-		"chokidar": "^5.0.0",
-		"defu": "^6.1.7",
-		"mime": "^4.1.0"
+		"@marshift/argus": "1.2.x",
+		"chokidar": "6.0.x",
+		"defu": "6.1.4",
+		"mime": "4.1.x"
 	},
 	"devDependencies": {
-		"tsdown": "^0.22.2"
+		"tsdown": "0.23.x"
 	}
 }
