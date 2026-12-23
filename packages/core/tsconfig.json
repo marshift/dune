@@ -8,6 +8,5 @@
 		"module": "NodeNext",
 		"declaration": true,
 		"skipLibCheck": true,
-		"allowJs": true
 	}
 }
