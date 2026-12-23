@@ -7,12 +7,6 @@
 		"directory": "packages/cli"
 	},
 	"type": "module",
-	"files": [
-		"./src/",
-		"./dist/"
-	],
-	"module": "./dist/index.js",
-	"types": "./dist/index.d.ts",
 	"exports": {
 		".": {
 			"import": {
@@ -22,14 +16,17 @@
 		},
 		"./package.json": "./package.json"
 	},
+	"module": "./dist/index.js",
+	"types": "./dist/index.d.ts",
 	"bin": {
 		"dune": "./dist/cli.js"
 	},
+	"files": [
+		"./src/",
+		"./dist/"
+	],
 	"scripts": {
 		"prepublish": "tsdown"
-	},
-	"peerDependencies": {
-		"@dunejs/core": "2.x"
 	},
 	"dependencies": {
 		"@dunejs/core": "2.x",
@@ -40,5 +37,8 @@
 	},
 	"devDependencies": {
 		"tsdown": "0.23.x"
+	},
+	"peerDependencies": {
+		"@dunejs/core": "2.x"
 	}
 }

@@ -7,21 +7,6 @@
 		"directory": "packages/core"
 	},
 	"type": "module",
-	"files": [
-		"./src/",
-		"./dist/"
-	],
-	"module": "./dist/index.js",
-	"types": "./dist/index.d.ts",
-	"exports": {
-		".": {
-			"import": {
-				"types": "./dist/index.d.ts",
-				"default": "./dist/index.js"
-			}
-		},
-		"./package.json": "./package.json"
-	},
 	"imports": {
 		"#lib/remote/fetch": {
 			"deno": "./dist/lib/remote/fetch/web.js",
@@ -36,6 +21,21 @@
 			"default": "./dist/lib/remote/import/uri.js"
 		}
 	},
+	"exports": {
+		".": {
+			"import": {
+				"types": "./dist/index.d.ts",
+				"default": "./dist/index.js"
+			}
+		},
+		"./package.json": "./package.json"
+	},
+	"module": "./dist/index.js",
+	"types": "./dist/index.d.ts",
+	"files": [
+		"./src/",
+		"./dist/"
+	],
 	"scripts": {
 		"prepublish": "tsc"
 	},

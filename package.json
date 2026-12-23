@@ -1,7 +1,7 @@
 {
 	"private": true,
-	"author": "marshift & contributors",
 	"license": "BSD-3-Clause",
+	"author": "marshift & contributors",
 
 	"workspaces": ["./packages/*"],
 	"devDependencies": {
