@@ -7,7 +7,7 @@
 		"dev": "dune serve --dev"
 	},
 	"dependencies": {
-		"@dunejs/cli": "workspace:*",
-		"@dunejs/core": "workspace:*"
+		"@dunejs/cli": "*",
+		"@dunejs/core": "*"
 	}
 }

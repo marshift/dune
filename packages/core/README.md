@@ -5,7 +5,7 @@ intended to run in every modern JS environment - including the web. currently, o
 
 ## installation
 ```sh
-pnpm i @dunejs/core # Use your preferred package manager!
+npm i @dunejs/core
 ```
 
 ## usage

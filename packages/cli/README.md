@@ -5,7 +5,7 @@ intended to run on node, but should work flawlessly on deno and bun, too.
 
 ## installation
 ```sh
-pnpm i @dunejs/core @dunejs/cli # Use your preferred package manager!
+npm i @dunejs/core @dunejs/cli
 ```
 <sub>this package peer-depends on `@dunejs/core`. make sure you install a compatible version!</sub>
 

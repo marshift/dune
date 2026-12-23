@@ -29,10 +29,10 @@
 		"prepublish": "tsdown"
 	},
 	"peerDependencies": {
-		"@dunejs/core": "workspace:2.x"
+		"@dunejs/core": "2.x"
 	},
 	"dependencies": {
-		"@dunejs/core": "workspace:2.x",
+		"@dunejs/core": "2.x",
 		"@marshift/argus": "^1.2.2",
 		"chokidar": "^5.0.0",
 		"defu": "^6.1.7",
